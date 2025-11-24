@@ -22,3 +22,137 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+
+# ===========================
+# macOS
+# ===========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# ===========================
+# Python / Django
+# ===========================
+
+# Byte-compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Django stuff
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+
+# Staticfiles (collectstatic output)
+staticfiles/
+static/
+STATIC_ROOT/
+assets/
+
+# dotenv
+.env
+.env.*
+*.env
+
+# ===========================
+# Node / React / Vite
+# ===========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Vite
+dist/
+*.local
+*.swp
+
+# Logs
+logs/
+*.log
+*.gz
+
+# Dependency directories
+jspm_packages/
+
+# Editor backups
+*.tmp
+*.temp
+
+# Build outputs
+build/
+dist/
+.cache/
+.next/
+.out/
+.vite/
+vite.config.ts.timestamp*
+
+# ===========================
+# VS Code
+# ===========================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+.vscode-test/
+.vscode-history/
+
+# ===========================
+# General IDE
+# ===========================
+.idea/
+*.iml
+*.sublime-workspace
+*.sublime-project
+
+# ===========================
+# Misc
+# ===========================
+*.swp
+*.swo
+*~
+Thumbs.db
+ehthumbs.db
+Desktop.ini
